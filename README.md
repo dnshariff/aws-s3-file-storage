@@ -36,6 +36,9 @@ cd ../client && npm install
 Configure your `.env`:
 
 AWS_ACCESS_KEY_ID=your_key
+
 AWS_SECRET_ACCESS_KEY=your_secret
+
 AWS_REGION=us-east-1
+
 S3_BUCKET_NAME=your_bucket
